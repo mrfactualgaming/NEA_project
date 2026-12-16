@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    {% load static %}
+    <link rel="stylesheet" type="text/css" href="{% static 'style.css' %}">
+
+</head>
+
+<body>  
+
+    <div class="box1">
+
+        <h1>Log In</h1>
+
+        <form method="POST" class="login-form">
+
+            {% csrf_token %}
+
+            <label for="username">Username</label>
+            <input type="text" name="username" id="username" required>
+
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" required>
+
+            <button class="button button21" type="submit">
+                Log In
+            </button>
+
+        </form>
+
+        {% for message in messages %}
+            <p>{{ message }}</p>
+        {% endfor %}
+
+    </div>
+
+<a href="{% url 'password_reset' %}">
+    <span class="Forgot_your_password">Forgot your password?</span>
+</a>
+
+
+</body>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Quiz Simulation</title>
+    {% load static %}
+    <link rel="stylesheet" type="text/css" href="{% static 'style.css' %}">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="/">
+        <span class="emoji">🏠︎</span>
+        
+    </a>
+
+    <a href="/login/">                      
+        <span class="Log_in">Log In</span>
+    </a>
+
+    
+</nav>
+
+<div class="Profile-Picture">
+    <label for="Profile"></label>
+    <select name="Profile" id="Profile">
+        <option value="Sign Out">👤</option>
+        <option value="Sign Out">Sign Out</option>
+    </select>
+</div>
+
+
+<div class="image-container">
+  <img src="{% static 'Logo_no_bg.png' %}" alt="Logo" class="logo-main">
+</div>
+
+<div class="box2">
+    <h1>Contact Us</h1>
+    <h2>Email: madeupemail@gmail.com</h2>
+    <h3>Address: 4 Schnell Drive, Manchester, STU5 NUE<h3>
+    <h4>Phone Number: 07700 900000<h4>
+    <h5>Register</h5>
+
+    <form method="POST" class="login-form">
+        {% csrf_token %}
+
+        <div class="first_name">
+            <label for="first_name" class="first_name-label">First Name</label>
+            <input type="text" name="first_name" id="first_name" required>
+        </div>
+
+        <div class="last_name">
+            <label for="last_name" class="last_name-label">Last Name</label>
+            <input type="text" name="last_name" id="last_name" required>
+        </div>
+
+        <div class="email">
+            <label for="email" class="email-label">Email</label>
+            <input type="email" name="email" id="email" required>
+        </div>
+
+        <div class="password_registration">
+            <label for="password_registration" class="password_registration-label">Password</label>
+            <input type="password"name="password_registration"id="password_registration"required>
+                   
+                   
+                   
+        </div>
+
+    </form>
+</div>
+
+
+<h1>AI Quiz Generation</h1>
+
+<p>Generate a GPT-powered quiz generator that will give you a quiz based on the course of your choice!</p>
+
+<div class="GCSE">
+    <label for="GCSE">GCSE:</label>
+    <select name="GCSE" id="GCSE">
+        <option value="Please select">Please select</option>
+        <option value="AQA Combined Science">AQA Combined Science</option>
+        <option value="AQA Triple Science">AQA Triple Science</option>
+        <option value="Edexcel Combined Science">Edexcel Combined Science</option>
+        <option value="Edexcel Triple Science">Edexcel Triple Science</option>
+        <option value="OCR Combined Science">OCR Combined Science</option>
+        <option value="OCR Triple Science">OCR Triple Science</option>
+        <option value="Eduqas Combined Science">Eduqas Combined Science</option>
+        <option value="Eduqas Triple Science">Eduqas Triple Science</option>
+    </select>
+</div>
+
+<div class="A-Level">
+    <label for="A_Level">A Level:</label>
+    <select name="A_Level" id="A_Level">
+        <option value="Please select">Please select</option>
+        <option value="AQA">AQA</option>
+        <option value="Edexcel">Edexcel</option>
+        <option value="OCR A">OCR A</option>
+        <option value="OCR B">OCR B</option>
+        <option value="Eduqas">Eduqas</option>
+    </select>
+</div>
+
+<div class="Enter-Input">
+    <input type="text" name="input" id="input" placeholder="Message ChemicallyAI" required>
+    <a href=>
+        <button class="button button25">Generate Quiz</button>
+    </a>
+    
+</div>
+
+</body>
+</html>

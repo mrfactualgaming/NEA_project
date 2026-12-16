@@ -1,0 +1,1118 @@
+body {
+  background-color: rgb(46, 168, 184);
+  margin: 0;
+}
+
+.navbar {
+  background-color: white;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+.emoji {
+  font-size: 40px;
+  color: grey;
+}
+.navbar a:hover .emoji {
+  color: black;
+} 
+
+h1 {
+  text-align: center;
+  color: white;
+  margin-top: 130px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+  text-align: center;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.uninteractable-img {
+  /* Disables clicks, taps, hovers, and right-clicks */
+  pointer-events: none; 
+  
+  /* Prevents the blue highlight selection box */
+  user-select: none; 
+  
+  /* Specifically prevents desktop dragging ghost effects */
+  -webkit-user-drag: none; 
+}
+
+.image-container {
+  position: relative;
+}
+
+.Log_in {
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 40px;
+  color: black;
+  position: absolute;
+  top: 25px;
+  left: 1200px;
+}
+
+.navbar a:hover .Log_in {
+  color: gray;
+}
+
+.button {
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.button1 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 425px;
+  cursor: grab;
+}
+
+.button1:hover{
+  color: black;
+}
+
+.button2 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 560px;
+  cursor: grab;
+}
+
+.button2:hover{
+  color: black;
+}
+
+.button3 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 785px;
+  cursor: grab;
+}
+
+.button3:hover{
+  color: black;
+}
+
+.button4 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 910px;
+  cursor: grab;
+}
+
+.button4:hover{
+  color: black;
+}
+
+.button5 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 517px;
+  cursor: grab;
+}
+
+.button5:hover{
+  color: black;
+}
+
+.button6 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 650px;
+  cursor: grab;
+}
+
+.button6:hover{
+  color: black;
+}
+
+.button7 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 800px;
+  cursor: grab;
+}
+
+.button7:hover{
+  color: black;
+}
+
+.button8 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 925px;
+  cursor: grab;
+}
+
+.button8:hover{
+  color: black;
+}
+.button9 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 495px;
+  cursor: grab;
+}
+
+.button9:hover{
+  color: black;
+}
+
+.button10 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 625px;
+  cursor: grab;
+}
+
+.button10:hover{
+  color: black;
+}
+
+.button11 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 765px;
+  cursor: grab;
+}
+
+.button11:hover{
+  color: black;
+}
+
+.button12 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 900px;
+  cursor: grab;
+}
+
+.button12:hover{
+  color: black;
+}
+
+.button13 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 535px;
+  cursor: grab;
+}
+
+.button13:hover{
+  color: black;
+}
+
+.button14 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 815px;
+  cursor: grab;
+}
+
+.button14:hover{
+  color: black;
+}
+
+.button15 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 535px;
+  cursor: grab;
+}
+
+.button15:hover{
+  color: black;
+}
+
+.button16 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 815px;
+  cursor: grab;
+}
+
+.button16:hover{
+  color: black;
+}
+
+.button17 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 535px;
+  cursor: grab;
+}
+
+.button17:hover{
+  color: black;
+}
+
+.button18 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 815px;
+  cursor: grab;
+}
+
+.button18:hover{
+  color: black;
+}
+
+.button19 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 535px;
+  cursor: grab;
+}
+
+.button19:hover{
+  color: black;
+}
+
+.button20 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 815px;
+  cursor: grab;
+}
+
+.button20:hover{
+  color: black;
+}
+
+.button21 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 450px;
+  left: 385px;
+  width: 350px;
+  height: 100px;
+  border-radius: 150px;
+  cursor: grab;
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.button21:hover{
+  color: black;
+}
+
+.button22 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 575px;
+  cursor: grab;
+}
+
+.button22:hover{
+  color: black;
+}
+
+.button23 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 400px;
+  left: 815px;
+  cursor: grab;
+}
+
+.button23:hover{
+  color: black;
+}
+
+.button24 {
+  position: absolute;
+  background-color: #3A7DFF;
+  top: 475px;
+  left: 385px;
+  width: 350px;
+  height: 140px;
+  border-radius: 150px;
+  cursor: grab;
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.button24:hover{
+  color: black;
+}
+
+.button25 {
+  position: absolute;
+  background-color: #3A7DFF;
+  margin-top: 300px;
+  margin-left: -230px;
+  width: 315px;
+  height: 75px;
+  border-radius: 50px;
+  cursor: grab;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.button25:hover{
+  color: black;
+}
+
+.button26{
+  position:static;
+  margin-top: 150px;
+  margin-left: 310px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+  font-weight: bolder;
+}
+
+.button26:hover{
+  color: black;
+}
+
+.button27{
+  position: absolute;
+  margin-top: 150px;
+  margin-left: 25px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+  font-weight: bolder;
+}
+
+.button27:hover{
+  color: black;
+}
+
+.button28{
+  position: absolute;
+  margin-top: 150px;
+  margin-left: 125px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+  font-weight: bolder;
+}
+
+
+.button28:hover{
+  color: black;
+}
+
+.button29{
+  position: absolute;
+  margin-top: 150px;
+  margin-left: 225px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+  font-weight: bolder;
+}
+
+.button29:hover{
+  color: black;
+}
+
+.button30{
+  position: absolute;
+  margin-top: 150px;
+  margin-left: 325px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+  font-weight: bolder;
+}
+
+.button30:hover{
+  color: black;
+}
+
+.button31{
+  position: absolute;
+  margin-top: 150px;
+  margin-left: 425px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+  font-weight: bolder;
+}
+
+
+.button31:hover{
+  color: black;
+}
+
+.button32{
+  position: absolute;
+  margin-top: 150px;
+  margin-left: 525px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+  font-weight: bolder;
+}
+
+
+.button32:hover{
+  color: black;
+}
+
+.button33{
+  position: absolute;
+  margin-top: 150px;
+  margin-left: 625px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+  font-weight: bolder;
+}
+
+.button33:hover{
+  color: black;
+}
+
+.button34{
+  position: absolute;
+  margin-top: 150px;
+  margin-left: 725px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+  font-weight: bolder;
+}
+
+.button34:hover{
+  color: black;
+}
+
+.button35{
+  position: absolute;
+  margin-top: 150px;
+  margin-left: 825px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+  font-weight: bolder;
+}
+
+.button35:hover{
+  color: black;
+}
+
+.button36{
+  position: absolute;
+  margin-top: 80px;
+  margin-left: 1350px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+}
+
+.button36:hover{
+  color: black;
+}
+
+.button37{
+  position: absolute;
+  margin-top: 180px;
+  margin-left: 1350px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+}
+
+.button37:hover{
+  color: black;
+}
+
+.button38{
+  position: absolute;
+  margin-top: 280px;
+  margin-left: 1350px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+}
+
+.button38:hover{
+  color: black;
+}
+
+.button39{
+  position: absolute;
+  margin-top: 80px;
+  margin-left: 175px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+}
+
+.button39:hover{
+  color: black;
+}
+
+.button40{
+  position: absolute;
+  margin-top: 180px;
+  margin-left: 175px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+}
+
+.button40:hover{
+  color: black;
+}
+
+.button41{
+  position: absolute;
+  margin-top: 280px;
+  margin-left: 175px;
+  width: 75px;
+  height: 60px;
+  cursor: grab;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #D3D3D3;
+}
+
+.button41:hover{
+  color: black;
+}
+
+.box1 {
+  position: absolute;
+  width: 1150px;
+  height: 650px;
+  background-color: white;
+  border-radius: 150px;
+  top: 25px;
+  left: 200px;
+  display: flex;
+  align-items: top;
+  justify-content: center;
+}
+
+.box1 h1 {
+    position: absolute;
+    font-size: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: #000;
+    margin-top: 17px;
+}
+
+.Forgot_your_password {
+  font-weight: lighter;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  color: #0000FF;
+  position: absolute;
+  top: 600px;
+  left: 605px;
+}
+
+.Forgot_your_password:hover{
+  color: #800080;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+  margin-top: 150px;
+  margin-left: 0px;
+  width: 150px;
+  height: 150px;
+}
+
+.login-form input {
+    width: 300px;
+    height: 50px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+.login-form label {
+    width: 100%;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.box1 h2{
+    position:static;
+    font-size:50px;
+    margin:0;
+}
+
+.username-label {
+    position: relative;
+    top: -10px;
+}
+
+.password-label {
+    position: relative;
+    left: -10px;
+}
+
+.box2 {
+  position: absolute;
+  width: 15000px;
+  height: 1150px;
+  background-color: black;
+  top: 1000px;
+  left: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box2 h1 {
+    position: absolute;
+    font-size: 75px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: #fff;
+    margin-top: 30px;
+    top: 0px;
+    left: 560px;
+}
+
+.box2 h2 {
+    position: absolute;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    color: #fff;
+    margin-top: 30px;
+    top: 100px;
+    left: 560px;
+}
+
+.box2 h3 {
+    position: absolute;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    color: #fff;
+    margin-top: 30px;
+    top: 150px;
+    left: 560px;
+}
+
+.box2 h4 {
+    position: absolute;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    color: #fff;
+    margin-top: 30px;
+    top: 200px;
+    left: 560px;
+}
+
+.box2 h5 {
+    position: absolute;
+    font-size: 75px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: #fff;
+    margin-top: 30px;
+    top: 260px;
+    left: 560px;
+}
+
+.first_name {
+    position: relative;
+    left: -6780px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.last_name {
+    position: relative;
+    left: -6780px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.email {
+    position: relative;
+    left: -6780px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.password_registration {
+    position: relative;
+    left: -6780px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.image-container {
+    position: relative;
+}
+
+.image-container img:first-child {
+    position: absolute;
+    top: -160px;
+    left: 610px;
+    height: 150px;
+    width: 300px;
+
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.image-container img:nth-child(2) {
+    background: transparent;
+    position: absolute;
+    top: 50px;
+    left: 635px;
+    height: 100px;
+    width: 250px;
+
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.GCSE{
+    position: static;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+
+    margin-top: 250px;
+    margin-right: 850px;
+}
+
+.A-Level{
+  position: static;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  color: white;
+  font-weight: bold;
+
+  margin-top: -23px;
+  margin-left: 850px;
+}
+
+.Profile-Picture{
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 50px;
+  color: white;
+  font-weight: bold;
+  margin-top: -90px;
+  margin-left: 1350px;
+}
+
+.Enter-Input {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-left: 650px;
+    width: 15%;
+    height: 5%;
+    background-color: white;
+    padding: 0px;
+    font-size: 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 15px solid white;
+}
+
+body.molecular_simulation {
+  background-color: white;
+  margin: 0;
+}
+
+body.molecular_simulation .Profile-Picture{
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 50px;
+  color: white;
+  font-weight: bold;
+  margin-top: 40px;
+  margin-left: 1365px;
+}
+
+.body.molecular_simulation .navbar {
+  background-color: white;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+.body.molecular_simulation .emoji {
+  position: absolute;
+  top: 25px;
+  font-size: 40px;
+  color: grey;
+  margin-top: 100px;
+}
+.body.molecular_simulation .navbar a:hover .emoji {
+  color: black;
+}
+
+body.molecular_simulation .box2{
+  position: absolute;
+  width: 15000px;
+  height: 1150px;
+  background-color: black;
+  top: 1000px;
+  left: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body.molecular_simulation .uninteractable-img {
+  /* Disables clicks, taps, hovers, and right-clicks */
+  pointer-events: none; 
+  
+  /* Prevents the blue highlight selection box */
+  user-select: none; 
+  
+  /* Specifically prevents desktop dragging ghost effects */
+  -webkit-user-drag: none; 
+}
+
+body.molecular_simulation .image-container {
+  position: relative;
+}
+
+body.molecular_simulation .image-container img:first-child {
+    position: absolute;
+    top: -20px;
+    left: 610px;
+    height: 150px;
+    width: 300px;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+body .molecular_simulation .image-container img:nth-child(2) {
+    background: transparent;
+    position: absolute;
+    top: 50px;
+    left: 635px;
+    height: 100px;
+    width: 250px;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.body.molecular_simulation .Log_in {
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 40px;
+  color: black;
+  position: absolute;
+  top: 25px;
+  left: 1200px;
+}
+
+.body.molecular_simulation .navbar a:hover .Log_in {
+  color: gray;
+}
+
+body.molecular_simulation .box2 h1 {
+    position: absolute;
+    font-size: 75px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: #fff;
+    margin-top: 30px;
+    top: 0px;
+    left: 573px;
+}
+
+body.molecular_simulation .box2 h2 {
+    position: absolute;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    color: #fff;
+    margin-top: 30px;
+    top: 100px;
+    left: 580px;
+}
+
+body.molecular_simulation .box2 h3 {
+    position: absolute;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    color: #fff;
+    margin-top: 30px;
+    top: 150px;
+    left: 580px;
+}
+
+body.molecular_simulation .box2 h4 {
+    position: absolute;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    color: #fff;
+    margin-top: 30px;
+    top: 200px;
+    left: 580px;
+}
+
+body.molecular_simulation .box2 h5 {
+    position: absolute;
+    font-size: 75px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: #fff;
+    margin-top: 30px;
+    top: 260px;
+    left: 580px;
+}
+
+.body.molecular_simulation .first_name {
+    position: relative;
+    left: -6780px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body.molecular_simulation .last_name {
+    position: relative;
+    left: -6780px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body.molecular_simulation .email {
+    position: relative;
+    left: -6780px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body.molecular_simulation .password_registration {
+    position: relative;
+    left: -6780px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+div.Atoms{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+div.Manipulation_Menu{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+div.Bond_Menu{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}

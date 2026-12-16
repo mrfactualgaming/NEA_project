@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AQA Triple Science</title>
+    {% load static %}
+    <link rel="stylesheet" type="text/css" href="{% static 'style.css' %}">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="/">
+        <span class="emoji">🏠︎</span>
+        
+    </a>
+
+    <a href="/login/">
+        <span class="Log_in">Log In</span>
+    </a>
+
+    
+</nav>
+
+<div class="Profile-Picture">
+    <label for="Profile"></label>
+    <select name="Profile" id="Profile">
+        <option value="Sign Out">👤</option>
+        <option value="Sign Out">Sign Out</option>
+    </select>
+</div>
+
+<div class="image-container">
+  <img src="{% static 'Logo_no_bg.png' %}" alt="Logo" class="logo-main">
+</div>
+
+<div class="box2">
+    <h1>Contact Us</h1>
+    <h2>Email: madeupemail@gmail.com</h2>
+    <h3>Address: 4 Schnell Drive, Manchester, STU5 NUE<h3>
+    <h4>Phone Number: 07700 900000<h4>
+    <h5>Register</h5>
+
+    <form method="POST" class="login-form">
+        {% csrf_token %}
+
+        <div class="first_name">
+            <label for="first_name" class="first_name-label">First Name</label>
+            <input type="text" name="first_name" id="first_name" required>
+        </div>
+
+        <div class="last_name">
+            <label for="last_name" class="last_name-label">Last Name</label>
+            <input type="text" name="last_name" id="last_name" required>
+        </div>
+
+        <div class="email">
+            <label for="email" class="email-label">Email</label>
+            <input type="email" name="email" id="email" required>
+        </div>
+
+        <div class="password_registration">
+            <label for="password_registration" class="password_registration-label">Password</label>
+            <input type="password"name="password_registration"id="password_registration"required>
+                   
+                   
+                   
+        </div>
+
+    </form>
+</div>
+
+<h1>AQA Triple Science</h1>
+
+</body>
+</html>

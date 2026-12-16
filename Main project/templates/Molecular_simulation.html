@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Molecular Simulation</title>
+    {% load static %}
+    <link rel="stylesheet" type="text/css" href="{% static 'style.css' %}">
+
+</head>
+
+<body class="molecular_simulation">
+
+<nav class="molecular_simulation navbar">
+    <a href="/">
+        <span class="emoji">🏠︎</span>
+        
+    </a>
+
+    <a href="/login/">
+        <span class="Log_in">Log In</span>
+    </a>
+
+    
+</nav>
+
+<div class="molecular_simulation Profile-Picture">
+    <label for="molecular_simulation Profile-Picture"></label>
+    <select name="Profile" id="molecular_simulation Profile-Picture">
+        <option value="Sign Out">👤</option>
+        <option value="Sign Out">Sign Out</option>
+    </select>
+</div>
+
+
+<div class="molecular_simulation image-container">
+  <img src="{% static 'Logo_no_bg.png' %}" alt="Logo" class="logo-main">
+</div>
+
+<div class="molecular_simulation box2">
+    <h1>Contact Us</h1>
+    <h2>Email: madeupemail@gmail.com</h2>
+    <h3>Address: 4 Schnell Drive, Manchester, STU5 NUE<h3>
+    <h4>Phone Number: 07700 900000<h4>
+    <h5>Register</h5>
+
+    <form method="POST" class="login-form">
+        {% csrf_token %}
+
+        <div class="first_name">
+            <label for="first_name" class="first_name-label">First Name</label>
+            <input type="text" name="first_name" id="first_name" required>
+        </div>
+
+        <div class="last_name">
+            <label for="last_name" class="last_name-label">Last Name</label>
+            <input type="text" name="last_name" id="last_name" required>
+        </div>
+
+        <div class="email">
+            <label for="email" class="email-label">Email</label>
+            <input type="email" name="email" id="email" required>
+        </div>
+
+        <div class="password_registration">
+            <label for="password_registration" class="password_registration-label">Password</label>
+            <input type="password"name="password_registration"id="password_registration"required>
+        </div>
+
+    </form>
+</div>
+
+<div class="Atoms">
+<button class="button button26">H</button>
+
+<button class="button button27">C</button>
+
+<button class="button button28">N</button>
+
+<button class="button button29">O</button>
+
+<button class="button button30">P</button>
+
+<button class="button button31">S</button>
+
+<button class="button button32">F</button>
+
+<button class="button button33">Cl</button>
+
+<button class="button button34">Br</button>
+
+<button class="button button35">I</button>
+<div/>
+
+<div class="Manipulation_Menu">
+    <button class="button36">✥</button>
+    <button class="button37">💾</button>
+    <button class="button38">🗑️</button>
+</div>
+
+<div class="Bond_Menu">
+    <button class="button39">—</button>
+    <button class="button40">⚌</button>
+    <button class="button41">≡</button>
+</div>
+
+</body class="molecular_simulation">
+</html>

@@ -1,0 +1,31 @@
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path('', views.posts_list, name='posts_list'),
+    path('login/', views.posts_list, name='login'),
+    path('GCSE/', views.GCSE, name='GCSE'),
+    path('A_level/', views.A_level, name='A_level'),
+    path('AI_Quiz_Generation/', views.AI_Quiz_Generation, name='AI_Quiz_Generation'),
+    path('Molecular_Simulation/', views.molecular_simulation, name='molecular_simulation'),
+    path('AQA_ALevel/', views.aqa_a_level, name='aqa_alevel'),
+    path('Edexcel_ALevel/', views.edexcel_a_level, name='edexcel_alevel'),
+    path('OCR_ALevel_selection/', views.ocr_alevel_selection, name='ocr_alevel_selection'),
+    path('Eduqas_ALevel/', views.eduqas_a_level, name='eduqas_alevel'),
+    path('OCR_A_A_Level/', views.ocr_a_a_level, name='ocr_a_a_level'),
+    path('OCR_B_A_Level/', views.ocr_b_a_level, name='ocr_b_a_level'),
+    path('Eduqas_A_Level/', views.eduqas_a_level, name='eduqas_a_level'),
+    path('AQA_GCSE_Selection/', views.aqa_gcse_selection, name='aqa_gcse_selection'),
+    path('Edexcel_GCSE_Selection/', views.edexcel_gcse_selection, name='edexcel_gcse_selection'),
+    path('OCR_GCSE_Selection/', views.ocr_gcse_selection, name='ocr_gcse_selection'),
+    path('Eduqas_GCSE_Selection/', views.eduqas_gcse_selection, name='eduqas_gcse_selection'),
+    path('AQA_GCSE_Combined_Science/', views.aqa_gcse_combined_science, name='aqa_gcse_combined_science'),
+    path('AQA_GCSE_Triple_Science/', views.aqa_gcse_triple_science, name='aqa_gcse_triple_science'),
+    path('Edexcel_GCSE_Combined_Science/', views.edexcel_gcse_combined_science, name='edexcel_gcse_combined_science'),
+    path('Edexcel_GCSE_Triple_Science/', views.edexcel_gcse_triple_science, name='edexcel_gcse_triple_science'),
+    path('OCR_GCSE_Combined_Science/', views.ocr_gcse_combined_science, name='ocr_gcse_combined_science'),
+    path('OCR_GCSE_Triple_Science/', views.ocr_gcse_triple_science, name='ocr_gcse_triple_science'),
+    path('Eduqas_GCSE_Combined_Science/', views.eduqas_gcse_combined_science, name='eduqas_gcse_combined_science'),
+    path('Eduqas_GCSE_Triple_Science/', views.eduqas_gcse_triple_science, name='eduqas_gcse_triple_science'),
+    path('password_reset/', views.password_reset, name='password_reset'),
+]
